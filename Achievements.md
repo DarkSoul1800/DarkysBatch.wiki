@@ -1,4 +1,4 @@
-The current version **1.5.2** has a total of **71** achievements, 6 of which are shadow achievements.
+The current version **1.5.2** has a total of **71** achievements, **6** of which are shadow achievements.
 
 ## X cookies from clicking
 
@@ -360,3 +360,55 @@ Purchase <b>all plant upgrades</b>. *"It takes a looooong time."*
 ![icon](https://i.imgur.com/tbLM1Ny.png)
 
 Purrchase <b>every kitten upgrade</b>. *"Are you sick of these puns yet?"*
+
+## Prestige level
+
+### Heavenly
+
+![icon](https://i.imgur.com/lgh2sjZ.png)
+
+Reach prestige level <b>100</b>.
+
+### Transcendent
+
+![icon](https://i.imgur.com/sWAzI5T.png)
+
+Reach prestige level <b>10,000</b>.
+
+### Higher energy state
+
+![icon](https://i.imgur.com/rWvcLnj.png)
+
+Reach prestige level <b>1 million</b>.
+
+### Omniverse
+
+![icon](https://i.imgur.com/Vt7pMGN.png)
+
+Reach prestige level <b>100 million</b>.
+
+### The Ascendant
+
+![icon](https://i.imgur.com/jToqjhk.png)
+
+Reach prestige level <b>10 billion</b>.
+
+## Other
+
+### Quincentennial and a half
+
+![icon](https://i.imgur.com/9rlcYHt.png)
+
+Have at least <b>550 of everything</b>. *"Yes I just did that."*
+
+### All you had to do was ask
+
+![icon](https://i.imgur.com/0T4uL8E.png)
+
+Click this custom achievement's slot. *"Here you go."*
+
+### Secret fortune
+
+![icon](https://i.imgur.com/GxKjX77.png)
+
+Purchase the <b>3 secret prestige upgrades</b>. *"You got more than one ace up your sleeve, huh?"*
