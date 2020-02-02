@@ -24,25 +24,25 @@ Make <b>10 nonillion</b> cookies from clicking.
 
 ![icon](https://i.imgur.com/jWSCJw1.png)
 
-Make <b>1 decillion</b> cookies from clicking.
+Make <b>1 decillion</b> cookies from clicking. *"But its never over."*
 
 ### Sike, thats the wrong achievement
 
 ![icon](https://i.imgur.com/jfdyokh.png)
 
-Make <b>100 decillion</b> cookies from clicking.
+Make <b>100 decillion</b> cookies from clicking. *"The last achievement wasn't the final one."*
 
 ### How about we tap the cookie now
 
 ![icon](https://i.imgur.com/gvljoUz.png)
 
-Make <b>10 undecillion</b> cookies from clicking.
+Make <b>10 undecillion</b> cookies from clicking. *"I heard the mobile version is out now."*
 
 ### Cookie Destroyer
 
 ![icon](https://i.imgur.com/Axcim1i.png)
 
-Make <b>1 duodecillion</b> cookies from clicking.
+Make <b>1 duodecillion</b> cookies from clicking. *"Agent Johnson was here"*
 
 ### Give it a click
 
@@ -192,3 +192,171 @@ Have <b>550</b> fractal engines.
 ![icon](https://i.imgur.com/d0ZpzWn.png)
 
 Have <b>550</b> javascript consoles.
+
+## Buildings
+
+### Owner of Buildings
+
+![icon](https://i.imgur.com/e7VLtYu.png)
+
+Own <b>3000</b> buildings.
+
+### Build up
+
+![icon](https://i.imgur.com/CcKp6bl.png)
+
+Own <b>4000</b> buildings.
+
+### World-dominating company
+
+![icon](https://i.imgur.com/rcHSXML.png)
+
+Own <b>5000</b> buildings.
+
+### Creator of the Cookieverse
+
+![icon](https://i.imgur.com/TtkewLL.png)
+
+Own <b>6000</b> buildings.
+
+### Build until you can't build anymore
+
+![icon](https://i.imgur.com/1ptYzpn.png)
+
+Own <b>7000</b> buildings.
+
+### You built the guilt
+
+![icon](https://i.imgur.com/8apHkjh.png)
+
+Own <b>8000</b> buildings.
+
+### Overlord
+
+![icon](https://i.imgur.com/XoYJYKS.png)
+
+Own <b>9000</b> buildings.
+
+## Building level
+
+### Level 1 complete!
+
+![icon](https://i.imgur.com/TBK4dqv.png)
+
+Reach level <b>1</b> of every building.
+
+### Five Hive
+
+![icon](https://i.imgur.com/LaSMP5x.png)
+
+Reach level <b>5</b> of every building.
+
+## Upgrades
+
+### Purchaser of Upgrades
+
+![icon](https://i.imgur.com/3IdYgby.png)
+
+Purchase <b>300</b> upgrades.
+
+### Grade up
+
+![icon](https://i.imgur.com/64Qoj5l.png)
+
+Purchase <b>400</b> upgrades.
+
+### Earth-shattering association
+
+![icon](https://i.imgur.com/3rmpBhh.png)
+
+Purchase <b>500</b> upgrades.
+
+## Prestige upgrades
+
+### Pretty prestige
+
+![icon](https://i.imgur.com/KcHTH8W.png)
+
+Purchase <b>15</b> prestige upgrades.
+
+### Live and learn
+
+![icon](https://i.imgur.com/6sAppcL.png)
+
+Purchase <b>30</b> prestige upgrades. *"And never forget."*
+
+### We will stay with you forever
+
+![icon](https://i.imgur.com/UXTJ776.png)
+
+Purchase <b>60</b> prestige upgrades. *"Don't reset us."*
+
+## Synergy upgrades
+
+### It's sweet, sweet, sweet Synergy
+
+![icon](https://i.imgur.com/2UtTjQe.png)
+
+Purchase <b>all Synergy I upgrades</b>. *"It's ours for the baking."*
+
+### Out of Energy? Get Synergy!
+
+![icon](https://i.imgur.com/HxdtlhB.png)
+
+Purchase <b>all Synergy II upgrades</b>.
+
+## Purchase all x upgrades
+
+### Getting fancy
+
+![icon](https://i.imgur.com/JjH8IFp.png)
+
+Purchase <b>all fancy biscuits</b>.
+
+### Emmanuel Macaron
+
+![icon](https://i.imgur.com/FYlhhKx.png)
+
+Purchase <b>all macarons</b>.
+
+### You wanna be popular?
+
+![icon](https://i.imgur.com/4C6GZKW.png)
+
+Purchase <b>all popular biscuits</b>.
+
+### Rich butterfingers
+
+![icon](https://i.imgur.com/8Q4i2ZD.png)
+
+Purchase <b>all rich butter cookies</b>.
+
+### Pastries from the past
+
+![icon](https://i.imgur.com/vgNm2Is.png)
+
+Purchase <b>all pastries</b>.
+
+### Bake me, maybe?
+
+![icon](https://i.imgur.com/IyNxidx.png)
+
+Purchase <b>all maybe cookies</b>.
+
+### Burger Clicker
+
+![icon](https://i.imgur.com/g7mZA6y.png)
+
+Purchase <b>all not cookies</b>. *"Shoutout to the old Idle Game Maker!"*
+
+### Collecting these is like growing plants
+
+![icon](https://i.imgur.com/inDCwZo.png)
+
+Purchase <b>all plant upgrades</b>. *"It takes a looooong time."*
+
+### Purrfect Perfection
+
+![icon](https://i.imgur.com/tbLM1Ny.png)
+
+Purrchase <b>every kitten upgrade</b>. *"Are you sick of these puns yet?"*
