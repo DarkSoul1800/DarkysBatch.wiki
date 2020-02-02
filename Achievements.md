@@ -412,3 +412,41 @@ Click this custom achievement's slot. *"Here you go."*
 ![icon](https://i.imgur.com/GxKjX77.png)
 
 Purchase the <b>3 secret prestige upgrades</b>. *"You got more than one ace up your sleeve, huh?"*
+
+## Shadow
+
+### Mod-God complex
+
+![icon](https://i.imgur.com/5fbDd61.png)
+
+Name yourself <b>Darky</b>. *"Ducky."*
+
+### Golden Jackpot
+
+![icon](https://i.imgur.com/saOrvmh.png)
+
+Click <b>77,777 golden cookies</b>.
+
+### I like playing supportive characters
+
+![icon](https://i.imgur.com/3zTjQRx.png)
+
+Dashnet reached <b>10</b> heralds.
+
+### That's a lot of money
+
+![icon](https://i.imgur.com/3zTjQRx.png)
+
+Dashnet reached <b>25</b> heralds.
+
+### You really want us to make games for you, huh?
+
+![icon](https://i.imgur.com/3zTjQRx.png)
+
+Dashnet reached <b>50</b> heralds.
+
+### Thank you guys so much!
+
+![icon](https://i.imgur.com/3zTjQRx.png)
+
+Dashnet reached <b>100</b> heralds.
