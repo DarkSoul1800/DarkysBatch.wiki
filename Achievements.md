@@ -1,6 +1,6 @@
 The current version **1.5.2** has a total of **71** achievements, 6 of which are shadow achievements.
 
-## Mouse
+## X cookies from clicking
 
 ### Stop it, it clickles
 
@@ -67,3 +67,128 @@ Make <b>1 quattuorduodecillion</b> cookies from clicking.
 ![icon](https://i.imgur.com/Ud8pYdx.png)
 
 Make <b>10 quattuordecillion</b> cookies from clicking.
+
+## Big cookie clicks
+
+### Clicker
+
+![icon](https://i.imgur.com/psXZbl3.png)
+
+Click on the big cookie <b>1,000</b> times.
+
+### Advanced Clicker
+
+![icon](https://i.imgur.com/7bntXuh.png)
+
+Click on the big cookie <b>10,000</b> times.
+
+### Expert Clicker
+
+![icon](https://i.imgur.com/k1e1NYs.png)
+
+Click on the big cookie <b>25,000</b> times.
+
+## X of buildings
+
+### Squeak goes the mouse
+
+![icon](https://i.imgur.com/tK6wDMi.png)
+
+Have <b>700</b> cursors.
+
+### I'm too old for this
+
+![icon](https://i.imgur.com/kutFEM5.png)
+
+Have <b>600</b> grandmas.
+
+### Gorden garden
+
+![icon](https://i.imgur.com/pEKhE5J.png)
+
+Have <b>550</b> farms.
+
+### A fine mine you got there
+
+![icon](https://i.imgur.com/dOzarAd.png)
+
+Have <b>550</b> mines.
+
+### Working 24/7
+
+![icon](https://i.imgur.com/9cqKd6U.png)
+
+Have <b>550</b> factories.
+
+### Bank on it
+
+![icon](https://i.imgur.com/Yqzxwto.png)
+
+Have <b>550</b> banks.
+
+### Temple pun
+
+![icon](https://i.imgur.com/1mI8Xcv.png)
+
+Have <b>550</b> temples.
+
+### It's magic, Joel!
+
+![icon](https://i.imgur.com/m4eWWGr.png)
+
+Have <b>550</b> wizard towers.
+
+### My shipment arrives in the morning
+
+![icon](https://i.imgur.com/GZHLhW8.png)
+
+Have <b>550</b> shipments.
+
+### Turning cookies into gold since 2013
+
+![icon](https://i.imgur.com/udlKpRR.png)
+
+Have <b>550</b> alchemy labs.
+
+### A portal inside of a portal
+
+![icon](https://i.imgur.com/Zo12sqF.png)
+
+Have <b>550</b> portals.
+
+### It all began on the 8th of August, 2013
+
+![icon](https://i.imgur.com/7THqWPt.png)
+
+Have <b>550</b> time machines.
+
+### AntimatterCon
+
+![icon](https://i.imgur.com/ztyfM1O.png)
+
+Have <b>550</b> antimatter condensers.
+
+### Stop being a prissm
+
+![icon](https://i.imgur.com/l46WpD5.png)
+
+Have <b>550</b> prisms.
+
+
+### And yet you probably never got a blab
+
+![icon](https://i.imgur.com/E711wJe.png)
+
+Have <b>550</b> chancemakers.
+
+### Gouchnox
+
+![icon](https://i.imgur.com/lh9p40t.png)
+
+Have <b>550</b> fractal engines.
+
+### Follow the javascript
+
+![icon](https://i.imgur.com/d0ZpzWn.png)
+
+Have <b>550</b> javascript consoles.
