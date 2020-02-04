@@ -1,4 +1,4 @@
-The current version **1.0** has a total of **34** achievements, **1** of which is currently unused.
+The current version **1.0** has a total of **34** achievements, **+1** which is currently unused.
 
 ## Alabascream tier
 
@@ -344,5 +344,18 @@ Javascript consoles are <b>twice</b> as efficient. *"I am so tiered of this."*
 
 Unlock: Have **500** javascript consoles
 
+## Currently unused
 
+### Building up
 
+![icon](https://i.imgur.com/KwY0cTN.png)
+
+Everything is more efficient per building owned. *"I can already feel the power building up."*
+
+![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **1 million**
+
+Unlock: Have **100** buildings
+
+What it's supposed to do: Each building owned makes everything 0.005% more efficient.
+
+*Example:* 3568 buildings x 0.005 = Everything is **17.84%** more efficient.
