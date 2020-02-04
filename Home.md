@@ -1,4 +1,4 @@
-## Welcome to the *Darky's Achievements and Upgrades Batch* wiki!
+## Welcome to the Darky's Achievements and Upgrades Batch wiki!
 
 Here you can basically look at all the Achievements and Upgrades from both the Package and Collection mods as well as look at the Version History of said mods.
 
