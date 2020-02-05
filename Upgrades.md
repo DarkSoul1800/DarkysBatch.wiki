@@ -1,4 +1,4 @@
-The current version **1.0** has a total of **34** achievements, **+1** which is currently unused.
+The current version **1.0** has a total of **34** upgrades, **+1** which is currently unused.
 
 ## Alabascream tier
 
