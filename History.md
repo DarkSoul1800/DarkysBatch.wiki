@@ -1,4 +1,4 @@
-**Darky's Achievement Package** was first created on April 23, 2018 and released to the public on [Pastebin](https://pastebin.com/Qpv3rGm5) the day after on April 24, 2018. Since then the mod has received a total of **11** Updates. On February 2, 2020, the Pastebin version has received it's Final Update (still numbered as 1.5.1) with only this notification being added:
+**Darky's Achievement Package** was first created on April 23, 2018 and released to the public on [Pastebin](https://pastebin.com/Qpv3rGm5) the day after on April 24, 2018. Since then the mod has received a total of **11** Updates. On February 2, 2020, the Pastebin version has received it's Final Update (the unofficial 1.5.2 but still numbered as 1.5.1) with only this notification being added:
 
 ![message](https://i.imgur.com/iW4A3RO.png)
 
