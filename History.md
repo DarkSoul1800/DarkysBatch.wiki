@@ -6,6 +6,19 @@ On the same day, the Github version of the Package was released as well as the n
 
 ## Version History of Darky's Achievement Package
 
+### Version 1.6 [23/08/20]
+
+* Buildings owned expanded to 10,000
+* x of everything expanded to 600
+* Reach x level of every building expanded to 10
+* x cookies from clicking expanded to 10 quindecillion
+* Changed the icons of "Stop it, it clickles", "Keep up the click", "Squeak goes the mouse", "I'm too old for this" as well as "Gorden garden" down to "Follow the javascript"
+* Updated "Squeak goes the mouse" to 800
+* Updated "I'm too old for this" to 650
+* Updated "Gorden garden" down to "Follow the javascript" to 600
+* Added "Fortune #103" and "Kitten angels" to the requirements for "Purrfect Perfection"
+* Moved "Purfrect Perfection" next to "Jellicles"
+
 ### Version 1.5.2 [02/02/20]
 
 * Minor changes yet again to the ASS, thanks again to Aktan and G lander
