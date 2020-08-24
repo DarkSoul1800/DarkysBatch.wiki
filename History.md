@@ -1,8 +1,8 @@
-**Darky's Achievement Package** was first created on April 23, 2018 and released to the public on [Pastebin](https://pastebin.com/Qpv3rGm5) the day after on April 24, 2018. Since then the mod has received a total of **11** Updates. On February 2, 2020, the Pastebin version has received it's Final Update (the unofficial 1.5.2 but still numbered as 1.5.1) with only this notification being added:
+**Darky's Achievement Package** was first created on April 23, 2018 and released to the public on [Pastebin](https://pastebin.com/Qpv3rGm5) the day after on April 24, 2018. Since then the mod has received a total of **12** Updates. On February 2, 2020, the Pastebin version has received it's Final Update (the unofficial 1.5.2 but still numbered as 1.5.1) with only this notification being added:
 
 ![message](https://i.imgur.com/iW4A3RO.png)
 
-On the same day, the Github version of the Package was released as well as the new mod called **Darky's Armful Collection of Upgrades** which was first created just less than 4 months after the Package was first released: August 19, 2018. So far, this mod has received a total of **1** Update.
+On the same day, the Github version of the Package was released as well as the new mod called **Darky's Armful Collection of Upgrades** which was first created just less than 4 months after the Package was first released: August 19, 2018. So far, this mod has received a total of **2** Updates.
 
 ## Version History of Darky's Achievement Package
 
@@ -111,6 +111,11 @@ On the same day, the Github version of the Package was released as well as the n
 * new Achievements added: Reach prestige level 100 to 10 billion
 
 ## Version History for Darky's Armful Collection of Upgrades
+
+### Version 1.1 [24/08/20]
+
+* Because of the recent 2.028 update, this mod had to be downgraded from 34 to 16 upgrades.
+  * If you didn't know, _Darky's Armful Collection of Upgrades_ currently relies on unused tiers and since 2.028 uses up one of the before 2 unused ones, I am forced to downgrade the numbers of custom upgrades for the time being until we have a way to add custom tiers and with that stable custom upgrades.
 
 ### Version 1.0 [02/02/20]
 
