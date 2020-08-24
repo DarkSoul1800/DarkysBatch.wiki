@@ -1,4 +1,4 @@
-The current version **1.5.2** has a total of **71** achievements, **6** of which are shadow achievements.
+The current version **1.6** has a total of **73** achievements, **6** of which are shadow achievements.
 
 ## X cookies from clicking
 
