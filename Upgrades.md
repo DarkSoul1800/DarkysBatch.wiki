@@ -1,4 +1,4 @@
-The current version **1.1** has a total of **16** upgrades, **+1** which is currently unused.
+The current version **1.1** has a total of **16** upgrades, **+19** which is currently unused.
 
 ## Iridyum tier
 
