@@ -4,69 +4,69 @@ The current version **1.5.2** has a total of **71** achievements, **6** of which
 
 ### Stop it, it clickles
 
-![icon](https://i.imgur.com/qYWW0EO.png)
-
-Make <b>1 octillion</b> cookies from clicking.
-
-### Keep up the click
-
 ![icon](https://i.imgur.com/knYplG0.png)
 
 Make <b>100 octillion</b> cookies from clicking.
+
+### Keep up the click
+
+![icon](https://i.imgur.com/UlBIPIT.png)
+
+Make <b>10 nonillion</b> cookies from clicking.
 
 ### Clicking is the new booping
 
 ![icon](https://i.imgur.com/hGZv3cy.png)
 
-Make <b>10 nonillion</b> cookies from clicking.
+Make <b>1 decillion</b> cookies from clicking.
 
 ### The final click
 
 ![icon](https://i.imgur.com/jWSCJw1.png)
 
-Make <b>1 decillion</b> cookies from clicking. *"But its never over."*
+Make <b>100 decillion</b> cookies from clicking. *"But its never over."*
 
 ### Sike, thats the wrong achievement
 
 ![icon](https://i.imgur.com/jfdyokh.png)
 
-Make <b>100 decillion</b> cookies from clicking. *"The last achievement wasn't the final one."*
+Make <b>10 undecillion</b> cookies from clicking. *"The last achievement wasn't the final one."*
 
 ### How about we tap the cookie now
 
 ![icon](https://i.imgur.com/gvljoUz.png)
 
-Make <b>10 undecillion</b> cookies from clicking. *"I heard the mobile version is out now."*
+Make <b>1 duodecillion</b> cookies from clicking. *"I heard the mobile version is out now."*
 
 ### Cookie Destroyer
 
 ![icon](https://i.imgur.com/Axcim1i.png)
 
-Make <b>1 duodecillion</b> cookies from clicking. *"Agent Johnson was here"*
+Make <b>100 duodecillion</b> cookies from clicking. *"Agent Johnson was here"*
 
 ### Give it a click
 
 ![icon](https://i.imgur.com/F7IWCuw.png)
 
-Make <b>100 duodecillion</b> cookies from clicking.
+Make <b>10 tredecillion</b> cookies from clicking.
 
 ### Clicking Frenzy: Our Lord and Saviour
 
 ![icon](https://i.imgur.com/KKr2C6X.png)
 
-Make <b>10 tredecillion</b> cookies from clicking.
+Make <b>1 quattuordecillion</b> cookies from clicking.
 
 ### Hand-made cookies are still the best
 
 ![icon](https://i.imgur.com/GztWp2X.png)
 
-Make <b>1 quattuorduodecillion</b> cookies from clicking.
+Make <b>100 quattuorduodecillion</b> cookies from clicking.
 
 ### My strange clicking addiction
 
 ![icon](https://i.imgur.com/Ud8pYdx.png)
 
-Make <b>10 quattuordecillion</b> cookies from clicking.
+Make <b>10 quindecillion</b> cookies from clicking.
 
 ## Big cookie clicks
 
@@ -92,106 +92,105 @@ Click on the big cookie <b>25,000</b> times.
 
 ### Squeak goes the mouse
 
-![icon](https://i.imgur.com/tK6wDMi.png)
+![icon](https://i.imgur.com/uXJTy7g.png)
 
-Have <b>700</b> cursors.
+Have <b>800</b> cursors.
 
 ### I'm too old for this
 
-![icon](https://i.imgur.com/kutFEM5.png)
+![icon](https://i.imgur.com/kCngn4v.png)
 
-Have <b>600</b> grandmas.
+Have <b>650</b> grandmas.
 
 ### Gorden garden
 
-![icon](https://i.imgur.com/pEKhE5J.png)
+![icon](https://i.imgur.com/M2Lft6w.png)
 
-Have <b>550</b> farms.
+Have <b>600</b> farms.
 
 ### A fine mine you got there
 
-![icon](https://i.imgur.com/dOzarAd.png)
+![icon](https://i.imgur.com/AsaUajQ.png)
 
-Have <b>550</b> mines.
+Have <b>600</b> mines.
 
 ### Working 24/7
 
-![icon](https://i.imgur.com/9cqKd6U.png)
+![icon](https://i.imgur.com/oBiS8pX.png)
 
-Have <b>550</b> factories.
+Have <b>600</b> factories.
 
 ### Bank on it
 
-![icon](https://i.imgur.com/Yqzxwto.png)
+![icon](https://i.imgur.com/P3bl2UN.png)
 
-Have <b>550</b> banks.
+Have <b>600</b> banks.
 
 ### Temple pun
 
-![icon](https://i.imgur.com/1mI8Xcv.png)
+![icon](https://i.imgur.com/aj2aMAg.png)
 
-Have <b>550</b> temples.
+Have <b>600</b> temples.
 
 ### It's magic, Joel!
 
-![icon](https://i.imgur.com/m4eWWGr.png)
+![icon](https://i.imgur.com/4Okykaw.png)
 
-Have <b>550</b> wizard towers.
+Have <b>600</b> wizard towers.
 
 ### My shipment arrives in the morning
 
-![icon](https://i.imgur.com/GZHLhW8.png)
+![icon](https://i.imgur.com/JV5U1q2.png)
 
-Have <b>550</b> shipments.
+Have <b>600</b> shipments.
 
 ### Turning cookies into gold since 2013
 
-![icon](https://i.imgur.com/udlKpRR.png)
+![icon](https://i.imgur.com/bP5Lff1.png)
 
-Have <b>550</b> alchemy labs.
+Have <b>600</b> alchemy labs.
 
 ### A portal inside of a portal
 
-![icon](https://i.imgur.com/Zo12sqF.png)
+![icon](https://i.imgur.com/Ek1dTNO.png)
 
-Have <b>550</b> portals.
+Have <b>600</b> portals.
 
 ### It all began on the 8th of August, 2013
 
-![icon](https://i.imgur.com/7THqWPt.png)
+![icon](https://i.imgur.com/joJtvR3.png)
 
-Have <b>550</b> time machines.
+Have <b>600</b> time machines.
 
 ### AntimatterCon
 
-![icon](https://i.imgur.com/ztyfM1O.png)
+![icon](https://i.imgur.com/DCPASTI.png)
 
-Have <b>550</b> antimatter condensers.
+Have <b>600</b> antimatter condensers.
 
 ### Stop being a prissm
 
-![icon](https://i.imgur.com/l46WpD5.png)
+![icon](https://i.imgur.com/xqCWrMV.png)
 
-Have <b>550</b> prisms.
-
+Have <b>600</b> prisms.
 
 ### And yet you probably never got a blab
 
-![icon](https://i.imgur.com/E711wJe.png)
+![icon](https://i.imgur.com/kjTr1YC.png)
 
-Have <b>550</b> chancemakers.
+Have <b>600</b> chancemakers.
 
 ### Gouchnox
 
-![icon](https://i.imgur.com/lh9p40t.png)
+![icon](https://i.imgur.com/7ePVC01.png)
 
-Have <b>550</b> fractal engines.
+Have <b>600</b> fractal engines.
 
 ### Follow the javascript
 
-![icon](https://i.imgur.com/d0ZpzWn.png)
+![icon](https://i.imgur.com/SZIZkTf.png)
 
-Have <b>550</b> javascript consoles.
+Have <b>600</b> javascript consoles.
 
 ## Buildings
 
@@ -199,43 +198,49 @@ Have <b>550</b> javascript consoles.
 
 ![icon](https://i.imgur.com/e7VLtYu.png)
 
-Own <b>3000</b> buildings.
+Own <b>3,000</b> buildings.
 
 ### Build up
 
 ![icon](https://i.imgur.com/CcKp6bl.png)
 
-Own <b>4000</b> buildings.
+Own <b>4,000</b> buildings.
 
 ### World-dominating company
 
 ![icon](https://i.imgur.com/rcHSXML.png)
 
-Own <b>5000</b> buildings.
+Own <b>5,000</b> buildings.
 
 ### Creator of the Cookieverse
 
 ![icon](https://i.imgur.com/TtkewLL.png)
 
-Own <b>6000</b> buildings.
+Own <b>6,000</b> buildings.
 
 ### Build until you can't build anymore
 
 ![icon](https://i.imgur.com/1ptYzpn.png)
 
-Own <b>7000</b> buildings.
+Own <b>7,000</b> buildings.
 
 ### You built the guilt
 
 ![icon](https://i.imgur.com/8apHkjh.png)
 
-Own <b>8000</b> buildings.
+Own <b>8,000</b> buildings.
 
 ### Overlord
 
 ![icon](https://i.imgur.com/XoYJYKS.png)
 
-Own <b>9000</b> buildings.
+Own <b>9,000</b> buildings.
+
+### That's enough, boss
+
+![icon](https://i.imgur.com/YSW371k.png)
+
+Own <b>10,000</b> buildings.
 
 ## Building level
 
@@ -250,6 +255,12 @@ Reach level <b>1</b> of every building.
 ![icon](https://i.imgur.com/LaSMP5x.png)
 
 Reach level <b>5</b> of every building.
+
+### This took forever
+
+![icon](https://i.imgur.com/pOzLgRv.png)
+
+Reach level <b>10</b> of every building.
 
 ## Upgrades
 
@@ -395,11 +406,11 @@ Reach prestige level <b>10 billion</b>.
 
 ## Other
 
-### Quincentennial and a half
+### Sexcentennial
 
-![icon](https://i.imgur.com/9rlcYHt.png)
+![icon](https://i.imgur.com/bgcBfTP.png)
 
-Have at least <b>550 of everything</b>. *"Yes I just did that."*
+Have at least <b>600 of everything</b>. *"Yes I just did that."*
 
 ### All you had to do was ask
 
