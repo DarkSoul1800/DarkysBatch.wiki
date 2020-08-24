@@ -1,168 +1,182 @@
-The current version **1.0** has a total of **34** upgrades, **+1** which is currently unused.
+The current version **1.1** has a total of **16** upgrades, **+1** which is currently unused.
 
-## Alabascream tier
+## Iridyum tier
 
 ### Granny talk
 
-![icon](https://i.imgur.com/lrnnqsu.png) 
+![icon](https://i.imgur.com/GOPDuH8.png) 
 
 Grandmas are <b>twice</b> as efficient. *"Only a few have survived."*
 
-![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **5 nonillion**
+![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **50 decillion**
 
-Unlock: Have **450** grandmas
+Unlock: Have **500** grandmas
 
 ### Chocolate chip seeds
 
-![icon](https://i.imgur.com/pEKhE5J.png) 
+![icon](https://i.imgur.com/M2Lft6w.png) 
 
 Farms are <b>twice</b> as efficient. *"Makes sense, right?"*
 
-![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **55 nonillion**
+![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **550 decillion**
 
-Unlock: Have **450** farms
+Unlock: Have **500** farms
 
 ### Omegadrill
 
-![icon](https://i.imgur.com/dOzarAd.png) 
+![icon](https://i.imgur.com/AsaUajQ.png) 
 
 Mines are <b>twice</b> as efficient. *"It's coming in late but we go it."*
 
-![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **600 nonillion**
+![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **6 undecillion**
 
-Unlock: Have **450** mines
+Unlock: Have **500** mines
 
 ### Pumping out new workers
 
-![icon](https://i.imgur.com/9cqKd6U.png) 
+![icon](https://i.imgur.com/oBiS8pX.png) 
 
 Factories are <b>twice</b> as efficient. *"Yes, we no longer need the birds and the bees, we can just create life itself!"*
 
-![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **6.5 decillion**
+![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **65 undecillion**
 
-Unlock: Have **450** factories
+Unlock: Have **500** factories
 
 ### Baking the dough
 
-![icon](https://i.imgur.com/Yqzxwto.png) 
+![icon](https://i.imgur.com/P3bl2UN.png) 
 
 Banks are <b>twice</b> as efficient. *"Instead of making the bucks."*
 
-![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **70 decillion**
+![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **700 undecillion**
 
-Unlock: Have **450** banks
+Unlock: Have **500** banks
 
 ### Cookie cults
 
-![icon](https://i.imgur.com/1mI8Xcv.png) 
+![icon](https://i.imgur.com/aj2aMAg.png) 
 
 Temples are <b>twice</b> as efficient. *"Every sunday they meet to bake in secret."*
 
-![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **1 undecillion**
+![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **10 duodecillion**
 
-Unlock: Have **450** temples
+Unlock: Have **500** temples
 
 ### Trix™️
 
-![icon](https://i.imgur.com/m4eWWGr.png) 
+![icon](https://i.imgur.com/4Okykaw.png) 
 
 Wizard towers are <b>twice</b> as efficient. *"Brand cookies which taste pretty bad but not taken off the market for some reason. These darn wizards and their silly magic, keeping their brand cookies alive with their magic!"*
 
-![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **16.5 undecillion**
+![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **165 duodecillion**
 
-Unlock: Have **450** wizard towers
+Unlock: Have **500** wizard towers
 
 ### Hyperspeed
 
-![icon](https://i.imgur.com/GZHLhW8.png) 
+![icon](https://i.imgur.com/JV5U1q2.png) 
 
 Shipments are <b>twice</b> as efficient. *"HYPE, HYPE, HYPE, HYPE!"*
 
-![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **255 undecillion**
+![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **2.55 tredecillion**
 
-Unlock: Have **450** shipments
+Unlock: Have **500** shipments
 
 ### The way we make golden cookies
 
-![icon](https://i.imgur.com/udlKpRR.png) 
+![icon](https://i.imgur.com/bP5Lff1.png) 
 
 Alchemy labs are <b>twice</b> as efficient. *"[REDACTED]"*
 
-![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **3.75 duodecillion**
+![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **37.5 tredecillion**
 
-Unlock: Have **450** alchemy labs
+Unlock: Have **500** alchemy labs
 
 ### Portal to nowhere
 
-![icon](https://i.imgur.com/Zo12sqF.png) 
+![icon](https://i.imgur.com/Ek1dTNO.png) 
 
-Portals are <b>twice</b> as efficient. *"A quiet place to store the cookies. I don't know why you would want to do that though."*
+Portals are <b>twice</b> as efficient. *"A quiet place to store the cookies. I don't know why you would want to do that though."
 
-![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **50 duodecillion**
+![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **500 tredecillion**
 
-Unlock: Have **450** portals
+Unlock: Have **500** portals
 
 ### Year of the weekly months without the days
 
-![icon](https://i.imgur.com/7THqWPt.png) 
+![icon](https://i.imgur.com/joJtvR3.png) 
 
 Time machines are <b>twice</b> as efficient. *"Counting the hourly seconds by minutes."*
 
-![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **700 duodecillion**
+![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **7 quattuordecillion**
 
-Unlock: Have **450** time machines
+Unlock: Have **500** time machines
 
 ### Bake matter
 
-![icon](https://i.imgur.com/ztyfM1O.png) 
+![icon](https://i.imgur.com/DCPASTI.png) 
 
 Antimatter condensers are <b>twice</b> as efficient. *"Just a bunch of tiny balls during scientific baking."*
 
-![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **8.5 tredecillion**
+![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **85 quattuordecillion**
 
-Unlock: Have **450** antimatter condensers
+Unlock: Have **500** antimatter condensers
 
 ### Shiny!!
 
-![icon](https://i.imgur.com/l46WpD5.png) 
+![icon](https://i.imgur.com/xqCWrMV.png) 
 
 Prisms are <b>twice</b> as efficient. *"Let's baking!"*
 
-![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **105 tredecillion**
+![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **1.05 quindecillion**
 
-Unlock: Have **450** prisms
+Unlock: Have **500** prisms
 
 ### Casino fever
 
-![icon](https://i.imgur.com/E711wJe.png) 
+![icon](https://i.imgur.com/kjTr1YC.png) 
 
 Chancemakers are <b>twice</b> as efficient. *"A dangerous place for your wallet has become heaven on earth for it."*
 
-![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **1.3 quattuordecillion**
+![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **13 quindecillion**
 
-Unlock: Have **450** chancemakers
+Unlock: Have **500** chancemakers
 
 ### Big brain time
 
-![icon](https://i.imgur.com/lh9p40t.png) 
+![icon](https://i.imgur.com/7ePVC01.png) 
 
 Fractal engines are <b>twice</b> as efficient. *"Think thonk."*
 
-![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **15.5 quattuordecillion**
+![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **155 quindecillion**
 
-Unlock: Have **450** fractal engines
+Unlock: Have **500** fractal engines
 
 ### Darky can't actually code
 
-![icon](https://i.imgur.com/d0ZpzWn.png) 
+![icon](https://i.imgur.com/SZIZkTf.png) 
 
 Javascript consoles are <b>twice</b> as efficient. *"He just happened to be smart enough to make both an achievement and upgrade mod for Cookie Clicker."*
 
-![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **3.55 quindecillion**
+![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **35.5 sexdecillion**
 
-Unlock: Have **450** javascript consoles
+Unlock: Have **500** javascript consoles
 
-## Iridyum tier
+## Currently unused
+
+### Building up
+
+![icon](https://i.imgur.com/KwY0cTN.png)
+
+Everything is more efficient per building owned. *"I can already feel the power building up."*
+
+![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **1 million**
+
+Unlock: Have **100** buildings
+
+What it's supposed to do: Each building owned makes everything 0.005% more efficient.
+
+*Example:* 3568 buildings x 0.005 = Everything is **17.84%** more efficient.
 
 ### Nonillion fingers
 
@@ -343,19 +357,3 @@ Javascript consoles are <b>twice</b> as efficient. *"I am so tiered of this."*
 ![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **35.5 sexdecillion**
 
 Unlock: Have **500** javascript consoles
-
-## Currently unused
-
-### Building up
-
-![icon](https://i.imgur.com/KwY0cTN.png)
-
-Everything is more efficient per building owned. *"I can already feel the power building up."*
-
-![price](https://vignette.wikia.nocookie.net/cookieclicker/images/5/59/Money.png) **1 million**
-
-Unlock: Have **100** buildings
-
-What it's supposed to do: Each building owned makes everything 0.005% more efficient.
-
-*Example:* 3568 buildings x 0.005 = Everything is **17.84%** more efficient.
