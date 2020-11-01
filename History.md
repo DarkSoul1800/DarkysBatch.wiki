@@ -1,10 +1,24 @@
-**Darky's Achievement Package** was first created on April 23, 2018 and released to the public on [Pastebin](https://pastebin.com/Qpv3rGm5) the day after on April 24, 2018. Since then the mod has received a total of **12** Updates. On February 2, 2020, the Pastebin version has received it's Final Update (the unofficial 1.5.2 but still numbered as 1.5.1) with only this notification being added:
+**Darky's Achievement Package** was first created on April 23, 2018 and released to the public on [Pastebin](https://pastebin.com/Qpv3rGm5) the day after on April 24, 2018. Since then the mod has received a total of **13** Updates. On February 2, 2020, the Pastebin version has received it's Final Update (the unofficial 1.5.2 but still numbered as 1.5.1) with only this notification being added:
 
 ![message](https://i.imgur.com/iW4A3RO.png)
 
 On the same day, the Github version of the Package was released as well as the new mod called **Darky's Armful Collection of Upgrades** which was first created just less than 4 months after the Package was first released: August 19, 2018. So far, this mod has received a total of **2** Updates.
 
 ## Version History of Darky's Achievement Package
+
+### Version 1.7 [01/11/20]
+
+*This Update sadly takes away 5 achievements (3 achievements added, 8 achievements removed)
+* Updated "Squeak goes the mouse" to 900
+* Updated "Gorden garden" down to "Follow the javascript" to 650
+* 650 of idleverse Achievement added
+* removed 4000 and 8000 of the "Own x buildings" and 300 and 400 of the "Own x upgrades" achievements due to the newest update officially adding those. However, the official icons for the building achievements have been changed to the original Package icons
+* "Overlord" achievement icon changed to the official "Sexcentennial" tier, "That's enough, boss" now has the previously used "Overlord" icon
+* x of everything expanded to 650
+* Changed the icons of "Squeak goes the mouse" as well as "Gorden garden" down to "Follow the javascript"
+* Due to a few complaints, the Herald achievements have been removed
+* new achievement: Purchase all dragon upgrades
+* Orteil, the man himself, had to come in and take a few minutes for me to help me fix my mod for the new Modding API that came with 2.03 (because i couldn't figure it out myself. But hey, at least because of this, he added something else new to the API)
 
 ### Version 1.6 [23/08/20]
 
