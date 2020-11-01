@@ -1,4 +1,4 @@
-The current version **1.6** has a total of **73** achievements, **6** of which are shadow achievements.
+The current version **1.7** has a total of **68** achievements, **2** of which are shadow achievements.
 
 ## X cookies from clicking
 
@@ -92,9 +92,9 @@ Click on the big cookie <b>25,000</b> times.
 
 ### Squeak goes the mouse
 
-![icon](https://i.imgur.com/uXJTy7g.png)
+![icon](https://i.imgur.com/gUO0lSN.png)
 
-Have <b>800</b> cursors.
+Have <b>900</b> cursors.
 
 ### I'm too old for this
 
@@ -104,93 +104,99 @@ Have <b>650</b> grandmas.
 
 ### Gorden garden
 
-![icon](https://i.imgur.com/M2Lft6w.png)
+![icon](https://i.imgur.com/rBMPvBN.png)
 
-Have <b>600</b> farms.
+Have <b>650</b> farms.
 
 ### A fine mine you got there
 
-![icon](https://i.imgur.com/AsaUajQ.png)
+![icon](https://i.imgur.com/rfpxsJK.png)
 
-Have <b>600</b> mines.
+Have <b>650</b> mines.
 
 ### Working 24/7
 
-![icon](https://i.imgur.com/oBiS8pX.png)
+![icon](https://i.imgur.com/jzkwdcn.png)
 
-Have <b>600</b> factories.
+Have <b>650</b> factories.
 
 ### Bank on it
 
-![icon](https://i.imgur.com/P3bl2UN.png)
+![icon](https://i.imgur.com/0Cv8zAh.png)
 
-Have <b>600</b> banks.
+Have <b>650</b> banks.
 
 ### Temple pun
 
-![icon](https://i.imgur.com/aj2aMAg.png)
+![icon](https://i.imgur.com/aZ3suwd.png)
 
-Have <b>600</b> temples.
+Have <b>650</b> temples.
 
 ### It's magic, Joel!
 
-![icon](https://i.imgur.com/4Okykaw.png)
+![icon](https://i.imgur.com/MJKPQOy.png)
 
-Have <b>600</b> wizard towers.
+Have <b>650</b> wizard towers.
 
 ### My shipment arrives in the morning
 
-![icon](https://i.imgur.com/JV5U1q2.png)
+![icon](https://i.imgur.com/tlsBrtZ.png)
 
-Have <b>600</b> shipments.
+Have <b>650</b> shipments.
 
 ### Turning cookies into gold since 2013
 
-![icon](https://i.imgur.com/bP5Lff1.png)
+![icon](https://i.imgur.com/LGdGjDX.png)
 
-Have <b>600</b> alchemy labs.
+Have <b>650</b> alchemy labs.
 
 ### A portal inside of a portal
 
-![icon](https://i.imgur.com/Ek1dTNO.png)
+![icon](https://i.imgur.com/28yhhCw.png)
 
-Have <b>600</b> portals.
+Have <b>650</b> portals.
 
 ### It all began on the 8th of August, 2013
 
-![icon](https://i.imgur.com/joJtvR3.png)
+![icon](https://i.imgur.com/1J9Ogpy.png)
 
-Have <b>600</b> time machines.
+Have <b>650</b> time machines.
 
 ### AntimatterCon
 
-![icon](https://i.imgur.com/DCPASTI.png)
+![icon](https://i.imgur.com/SwKDv9h.png)
 
-Have <b>600</b> antimatter condensers.
+Have <b>650</b> antimatter condensers.
 
 ### Stop being a prissm
 
-![icon](https://i.imgur.com/xqCWrMV.png)
+![icon](https://i.imgur.com/td56hHp.png)
 
-Have <b>600</b> prisms.
+Have <b>650</b> prisms.
 
 ### And yet you probably never got a blab
 
-![icon](https://i.imgur.com/kjTr1YC.png)
+![icon](https://i.imgur.com/JGnUsFB.png)
 
-Have <b>600</b> chancemakers.
+Have <b>650</b> chancemakers.
 
 ### Gouchnox
 
-![icon](https://i.imgur.com/7ePVC01.png)
+![icon](https://i.imgur.com/YYsSvka.png)
 
-Have <b>600</b> fractal engines.
+Have <b>650</b> fractal engines.
 
 ### Follow the javascript
 
-![icon](https://i.imgur.com/SZIZkTf.png)
+![icon](https://i.imgur.com/dycMjAO.png)
 
-Have <b>600</b> javascript consoles.
+Have <b>650</b> javascript consoles.
+
+### Don't call the fanverses, you fool
+
+![icon](https://i.imgur.com/7qFE17Q.png)
+
+Have <b>650</b> idleverses.
 
 ## Buildings
 
@@ -199,12 +205,6 @@ Have <b>600</b> javascript consoles.
 ![icon](https://i.imgur.com/e7VLtYu.png)
 
 Own <b>3,000</b> buildings.
-
-### Build up
-
-![icon](https://i.imgur.com/CcKp6bl.png)
-
-Own <b>4,000</b> buildings.
 
 ### World-dominating company
 
@@ -224,21 +224,15 @@ Own <b>6,000</b> buildings.
 
 Own <b>7,000</b> buildings.
 
-### You built the guilt
-
-![icon](https://i.imgur.com/8apHkjh.png)
-
-Own <b>8,000</b> buildings.
-
 ### Overlord
 
-![icon](https://i.imgur.com/XoYJYKS.png)
+![icon](https://i.imgur.com/jTHGR1l.png)
 
 Own <b>9,000</b> buildings.
 
 ### That's enough, boss
 
-![icon](https://i.imgur.com/YSW371k.png)
+![icon](https://i.imgur.com/XoYJYKS.png)
 
 Own <b>10,000</b> buildings.
 
@@ -264,23 +258,17 @@ Reach level <b>10</b> of every building.
 
 ## Upgrades
 
-### Purchaser of Upgrades
-
-![icon](https://i.imgur.com/3IdYgby.png)
-
-Purchase <b>300</b> upgrades.
-
-### Grade up
-
-![icon](https://i.imgur.com/64Qoj5l.png)
-
-Purchase <b>400</b> upgrades.
-
 ### Earth-shattering association
 
 ![icon](https://i.imgur.com/3rmpBhh.png)
 
 Purchase <b>500</b> upgrades.
+
+### Maker of the Idleverse
+
+![icon](https://i.imgur.com/mY5Tyam.png)
+
+Purchase <b>600</b> upgrades.
 
 ## Prestige upgrades
 
@@ -366,6 +354,12 @@ Purchase <b>all not cookies</b>. *"Shoutout to the old Idle Game Maker!"*
 
 Purchase <b>all plant upgrades</b>. *"It takes a looooong time."*
 
+### Spike the dragon
+
+![icon](https://i.imgur.com/IyNxidx.png)
+
+Purchase <b>all maybe cookies</b> *"Keep an eye on your gems."*
+
 ### Purrfect Perfection
 
 ![icon](https://i.imgur.com/tbLM1Ny.png)
@@ -406,11 +400,11 @@ Reach prestige level <b>10 billion</b>.
 
 ## Other
 
-### Sexcentennial
+### Sexcentennial and a half
 
 ![icon](https://i.imgur.com/bgcBfTP.png)
 
-Have at least <b>600 of everything</b>. *"Yes I just did that."*
+Have at least <b>650 of everything</b>. *"Yes I just did that."*
 
 ### All you had to do was ask
 
@@ -437,6 +431,32 @@ Name yourself <b>Darky</b>. *"Ducky."*
 ![icon](https://i.imgur.com/saOrvmh.png)
 
 Click <b>77,777 golden cookies</b>.
+
+## Removed Achievements
+
+### Build up
+
+![icon](https://i.imgur.com/CcKp6bl.png)
+
+Own <b>4,000</b> buildings.
+
+### You built the guilt
+
+![icon](https://i.imgur.com/8apHkjh.png)
+
+Own <b>8,000</b> buildings.
+
+### Purchaser of Upgrades
+
+![icon](https://i.imgur.com/3IdYgby.png)
+
+Purchase <b>300</b> upgrades.
+
+### Grade up
+
+![icon](https://i.imgur.com/64Qoj5l.png)
+
+Purchase <b>400</b> upgrades.
 
 ### I like playing supportive characters
 
