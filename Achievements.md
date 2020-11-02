@@ -192,7 +192,7 @@ Have <b>650</b> fractal engines.
 
 Have <b>650</b> javascript consoles.
 
-### Don't call the fanverses, you fool
+### Don't call them fanverses, you fool
 
 ![icon](https://i.imgur.com/7qFE17Q.png)
 
