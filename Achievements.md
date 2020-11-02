@@ -356,9 +356,9 @@ Purchase <b>all plant upgrades</b>. *"It takes a looooong time."*
 
 ### Spike the dragon
 
-![icon](https://i.imgur.com/IyNxidx.png)
+![icon](https://i.imgur.com/japPY6y.png)
 
-Purchase <b>all maybe cookies</b> *"Keep an eye on your gems."*
+Purchase <b>all maybe cookies</b>. *"Keep an eye on your gems."*
 
 ### Purrfect Perfection
 
